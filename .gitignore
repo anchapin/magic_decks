@@ -1,0 +1,41 @@
+# Magic: The Gathering Deck Collection - Git Ignore
+
+# Session logs (temporary files)
+.claude-sessions/
+
+# Terminal/process files
+logs/
+*.log
+*.pid
+
+# Temporary deck files
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Personal notes (if you want to keep private)
+# personal_notes/
+# private_brewing/
+
+# MCP server config files (may contain sensitive data)
+terminal-security.json
+terminal-tool.json
+
+# Backup files
+*.backup
+*~
