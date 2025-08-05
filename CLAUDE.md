@@ -18,25 +18,42 @@ magic_decks/
 
 ## MTG Arena Deck Format Standards
 
+### CRITICAL: Arena Import Compatibility
+**MTG Arena CANNOT import deck lists with inline comments or section headers.**
+- ❌ NO comments like `// === CREATURES ===` or `# Removal package`
+- ❌ NO section dividers within the deck list
+- ✅ Only card quantities and names in the main deck section
+- ✅ Comments ONLY at the top (before "Deck") or bottom (after deck list)
+
 ### Basic Format
 All deck lists should follow MTG Arena import format:
 ```
 <quantity> <Card Name>
 <quantity> <Card Name> (<Set Code>) <Collector Number>
 
-// Sideboard (separated by blank line)
 <quantity> <Card Name>
 ```
 
-### Example Standard Deck
+### Correct Arena-Compatible Format
 ```
+Deck
 4 Lightning Bolt
 4 Monastery Swiftspear
 2 Embercleave
 1 Castle Embereth
 
+Sideboard
 2 Roiling Vortex
 3 Redcap Melee
+```
+
+### WRONG Format (Arena Import Will Fail)
+```
+Deck
+// Creatures
+4 Monastery Swiftspear
+// Spells  
+4 Lightning Bolt
 ```
 
 ### Example Brawl Deck

@@ -12,6 +12,9 @@ logs/
 *.tmp
 *.bak
 
+# Deck files - personal brewing excluded from git
+*.txt
+
 # OS generated files
 .DS_Store
 .DS_Store?
