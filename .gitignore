@@ -35,6 +35,11 @@ Thumbs.db
 # personal_notes/
 # private_brewing/
 
+# Environment variables and sensitive data
+.env
+.env.local
+.env.*.local
+
 # MCP server config files (may contain sensitive data)
 terminal-security.json
 terminal-tool.json
